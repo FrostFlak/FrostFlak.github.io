@@ -118,7 +118,7 @@ window.FROSTFLAK_PROJECTS = [
     ],
     "playableLink": "https://frostflak.itch.io/scroll-inc",
     "repoLink": "",
-    "downloads": "",
+    "downloads": "2000+",
     "featured": true,
     "highlights": [
       "Implemented full gameplay using ECS"
